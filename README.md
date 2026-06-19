@@ -37,39 +37,7 @@ Before running, install:
 
 ---
 
-## Quick Start (Windows)
 
-### Step 1 — Start MongoDB
-Make sure MongoDB is running. You can verify by opening Command Prompt and typing:
-```
-mongosh
-```
-If it connects, MongoDB is running. Press Ctrl+C to exit mongosh.
-
-### Step 2 — Start the Backend Server
-Double-click `start-server.bat`
-OR open Command Prompt in the project folder and run:
-```
-cd server
-npm install
-node index.js
-```
-You should see:
-```
-MongoDB connected
-Server running on port 5000
-```
-
-### Step 3 — Start the React Frontend
-Open a **new** Command Prompt window and run:
-```
-cd client
-npm install
-npm start
-```
-The browser will open at **http://localhost:3000**
-
----
 
 ## Project Structure
 
@@ -110,28 +78,3 @@ chatify/
 
 ---
 
-## Environment Variables (server/.env)
-
-```
-PORT=5000
-MONGO_URI=mongodb://localhost:27017/chatify
-JWT_SECRET=chatify_super_secret_key_2024
-CLIENT_URL=http://localhost:3000
-```
-
-You can change `JWT_SECRET` to any random string for security.
-
----
-
-## Common Issues
-
-**MongoDB not connecting?**
-- Open Services (Win+R → services.msc) and make sure "MongoDB" service is Running
-- Or start it manually: `net start MongoDB` in admin Command Prompt
-
-**Port already in use?**
-- Change `PORT=5001` in `server/.env` and update the proxy in `client/package.json`
-
-**npm install fails?**
-- Make sure Node.js is installed: `node --version`
-- Try deleting `node_modules` folder and running `npm install` again
